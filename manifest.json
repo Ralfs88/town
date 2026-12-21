@@ -16,17 +16,17 @@
     }
   },
   "grants": {
-    "in-this-town": []
+    "in-this-town": [
+      "af388ad925f332d3d61cb4dc15e402ae"
+    ]
   },
   "revoked": {
     "in-this-town": [],
-    "all": [
-      "79d55c2a165243aabfa511d853d23992"
-    ]
+    "all": []
   },
   "message": "",
   "graceDays": 7,
-  "seq": 6,
-  "issued": "2026-12-21T11:38:12.158Z",
-  "signature": "3RusdUY4XFb5X8ejkteiCetFTeNefEd5B2syMOLwFXaW5u1XDEtkp9acveOLiC1R9pDv6tmfTXI3mMw5lSfhBQ=="
+  "seq": 7,
+  "issued": "2026-12-21T11:41:06.778Z",
+  "signature": "jVj1Q2Ytv4CSal01fjSuic3AonohM3FeYV0ILEWgiow3a578616RRsd1JOVy/8FyKOqpONfBo1mOlkUSX/ViCw=="
 }
