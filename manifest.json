@@ -16,7 +16,9 @@
     }
   },
   "grants": {
-    "in-this-town": []
+    "in-this-town": [
+      "af388ad925f332d3d61cb4dc15e402ae"
+    ]
   },
   "revoked": {
     "in-this-town": [],
@@ -24,7 +26,7 @@
   },
   "message": "",
   "graceDays": 7,
-  "seq": 2,
-  "issued": "2026-12-21T10:27:40.532Z",
-  "signature": "5jWhSliTziFG15Ad88RXwbRS+aVXXJZtYig1Dzkd65s1iSHFu4WAxHKVa6+DXlT5isiMCrF5z13opZkQ3J5cDw=="
+  "seq": 5,
+  "issued": "2026-12-21T11:08:03.787Z",
+  "signature": "4ZTiCb5CgoEmq0RQX5BNN32givGq8ePt5yEvukoDm+A6evG4tRjbw+eme0+0k+5pVK1jZ9OeMauwdiKI9H2UDg=="
 }
