@@ -9,8 +9,8 @@
       "access": "approval",
       "mandatory": true,
       "package": {
-        "url": "games/in-this-town/2.2.0-edc1cf0a.ittpkg",
-        "sha256": "edc1cf0a12f542b11a0218834bd4c5e75943dc4571b44bf680dfd4fe798216f5",
+        "url": "games/in-this-town/2.2.0-63431515.ittpkg",
+        "sha256": "634315159af0e841c50f325e7a63320b9dcf20f73d195a7f6b7440705d041d08",
         "size": 381401
       }
     }
@@ -24,7 +24,7 @@
   },
   "message": "",
   "graceDays": 7,
-  "seq": 1,
-  "issued": "2026-12-21T10:17:11.872Z",
-  "signature": "Mk/5Dwm5sP5EjTeeUW59gBIAxWByyVxY4UMLDNpy48ccM1MT/nzjsKeJG6dhkUp7jU1Buvf4w4a5op7w81S1AA=="
+  "seq": 2,
+  "issued": "2026-12-21T10:27:40.532Z",
+  "signature": "5jWhSliTziFG15Ad88RXwbRS+aVXXJZtYig1Dzkd65s1iSHFu4WAxHKVa6+DXlT5isiMCrF5z13opZkQ3J5cDw=="
 }
