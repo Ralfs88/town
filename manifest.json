@@ -1,0 +1,30 @@
+{
+  "format": "itt-manifest-1",
+  "games": {
+    "in-this-town": {
+      "name": "In This Town",
+      "tagline": "Your TikTok LIVE chat walks up to a 3D officer, and the town reacts.",
+      "version": "2.2.0",
+      "notes": "Officially launched!",
+      "access": "approval",
+      "mandatory": true,
+      "package": {
+        "url": "games/in-this-town/2.2.0-edc1cf0a.ittpkg",
+        "sha256": "edc1cf0a12f542b11a0218834bd4c5e75943dc4571b44bf680dfd4fe798216f5",
+        "size": 381401
+      }
+    }
+  },
+  "grants": {
+    "in-this-town": []
+  },
+  "revoked": {
+    "in-this-town": [],
+    "all": []
+  },
+  "message": "",
+  "graceDays": 7,
+  "seq": 1,
+  "issued": "2026-12-21T10:17:11.872Z",
+  "signature": "Mk/5Dwm5sP5EjTeeUW59gBIAxWByyVxY4UMLDNpy48ccM1MT/nzjsKeJG6dhkUp7jU1Buvf4w4a5op7w81S1AA=="
+}
